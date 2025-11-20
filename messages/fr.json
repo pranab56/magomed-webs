@@ -1,0 +1,701 @@
+{
+  "header": {
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "category": "Catégorie",
+      "brands": "Marques",
+      "contact": "Contact",
+      "services": "Services",
+      "findTopTalent": "Trouver les Meilleurs Talents",
+      "viewServices": "Voir les Services"
+    },
+    "search": {
+      "placeholder": "Rechercher",
+      "freelancer": "Freelance",
+      "client": "Client"
+    },
+    "auth": {
+      "login": "Connexion",
+      "signUp": "S'inscrire"
+    },
+    "userType": {
+      "freelancer": "Freelance",
+      "client": "Client"
+    },
+    "mobile": {
+      "menu": "Menu"
+    }
+  },
+  "clientNavber": {
+    "nav": {
+      "job_board": "Tableau d'Offres",
+      "tender": "Appels d'Offres",
+      "my_project": "Mes Projets",
+      "invoice": "Factures",
+      "inbox": "Messagerie",
+      "my_subscription": "Mon Abonnement",
+      "package": "Forfaits",
+      "view_profile": "Voir le Profil",
+      "help&support": "Aide & Support",
+      "signOut": "Déconnexion"
+    }
+  },
+  "companyNavber": {
+    "nav": {
+      "job_board": "Tableau d'offres",
+      "inbox": "Messagerie",
+      "my_subscription": "Mon abonnement",
+      "package": "Forfaits",
+      "view_profile": "Voir le profil",
+      "dashboard": "Tableau de bord",
+      "help&support": "Aide & support",
+      "signOut": "Déconnexion"
+    }
+  },
+  "freelancerNavber": {
+    "nav": {
+      "job_board": "Tableau d'Offres",
+      "tenders": "Appels d'Offres",
+      "my_project": "Mes Projets",
+      "invoice": "Factures",
+      "inbox": "Messagerie",
+      "my_subscription": "Mon Abonnement",
+      "all_freelancers": "Tous les Freelances",
+      "package": "Forfaits",
+      "view_profile": "Voir le Profil",
+      "connect": "Connecter Stripe",
+      "connected": "Connecté",
+      "help&support": "Aide & Support",
+      "signOut": "Déconnexion"
+    }
+  },
+  "home": {
+    "banner": {
+      "title": "L'avenir du Freelance. ",
+      "title1": "Contrats Directs.",
+      "title2": "Zéro Commission.",
+      "description": "Les clients se connectent avec les meilleurs freelances vérifiés. Les freelances gardent 100% de leurs revenus — pas de commissions, pas d'intermédiaires. Juste une collaboration directe et pure et une transparence totale."
+    },
+    "category": {
+      "title": "Parcourez nos meilleurs talents par catégorie",
+      "button": "Voir toutes les catégories"
+    },
+    "skilledFreelancers": {
+      "title": "Des Freelances Qualifiés.",
+      "title1": "Zéro Tracas.",
+      "description": "Accédez à des freelances bien notés sans le stress des recherches infinies ou des frais de commission élevés. Notre plateforme vous connecte directement avec des professionnels qualifiés en design, développement, rédaction, marketing, et plus encore. Que vous commenciez un nouveau projet ou ayez besoin d'un soutien expert, nous facilitons la recherche, l'embauche et la collaboration—sans tracas. Profitez de paiements sécurisés, de contrats directs et d'un contrôle total sur votre flux de travail.",
+      "role": "freelance",
+      "count": "500+",
+      "workPost": "missions freelance publiées",
+      "postCount": "300+"
+    },
+    "service": {
+      "title": "Nos services populaires",
+      "button": "Voir toutes les catégories",
+      "hireTopTalent": "Recruter les meilleurs talents",
+      "viewProject": "Voir le Projet",
+      "jobCompleted": "Jobs Completés",
+      "dailyRate": "Taux Journalier",
+      "experience": "Expérience"
+    },
+    "findTalent": {
+      "title": "Trouvez des talents à votre façon",
+      "description": "Accédez à un réseau mondial de professionnels indépendants qualifiés, prêts à vous aider à avancer plus vite et plus intelligemment. Que vous ayez besoin d'une solution rapide ou d'une refonte complète de votre entreprise, nos freelances apportent l'expertise et la flexibilité pour faire le travail correctement. Des petites tâches aux transformations à grande échelle, vous trouverez la correspondance parfaite pour vos objectifs—le tout au même endroit. Collaborez directement, gérez les projets facilement et expérimentez la liberté de travailler avec des talents de premier ordre à vos conditions.",
+      "button": "Trouver un freelance"
+    },
+    "whyChooseUs": {
+      "title": "Pourquoi nous choisir ?",
+      "title1": "Freelances Hautement Vérifiés",
+      "description1": "Travaillez avec des experts soigneusement sélectionnés qui répondent aux normes les plus élevées en matière de compétence, d'expérience et de fiabilité.",
+      "title2": "Zéro Frais de Commission",
+      "description2": "Tarification transparente garantie—payez ou gagnez exactement ce qui est convenu, sans frais cachés.",
+      "title3": "Des Talents Flexibles et Évolutifs",
+      "description3": "Embauchez pour de petites tâches ou des projets à grande échelle—quoi que vous ayez besoin, quand vous en avez besoin."
+    },
+    "ourClientSays": {
+      "title": "Ce que disent nos clients",
+      "issue1": "Processus Fluide",
+      "issue2": "Support Exceptionnel",
+      "issue3": "Plateforme de Confiance",
+      "issue4": "Plateforme de Confiance",
+      "description1": "Le processus d'achat de voiture était incroyablement fluide et sans tracas ! J'ai trouvé la voiture de mes rêves en quelques minutes, et l'équipe m'a guidé à chaque étape. Fortement recommandé pour quiconque cherche à acheter ou vendre une voiture !",
+      "description2": "Excellente service client ! La plateforme a rendu facile la comparaison des options et la recherche des meilleures offres. L'équipe de support a répondu à toutes mes questions et a assuré une expérience sans faille.",
+      "description3": "Cette plateforme change la donne pour les passionnés d'automobile. La transparence et la fiabilité m'ont donné confiance lors de l'achat. J'ai aussi vendu mon ancienne voiture ici, et le processus a été rapide et efficace !",
+      "description4": "Cette plateforme change la donne pour les passionnés d'automobile. La transparence et la fiabilité m'ont donné confiance lors de l'achat. J'ai aussi vendu mon ancienne voiture ici, et le processus a été rapide et efficace !",
+      "name1": "Jean Dupont",
+      "name2": "Sarah Johnson",
+      "name3": "Michel Brown",
+      "name4": "Michel Brown",
+      "review1": "Client Satisfait",
+      "review2": "Acheteur pour la Première Fois",
+      "review3": "Passionné d'Automobile",
+      "review4": "Passionné d'Automobile",
+      "button": "Voir plus"
+    },
+    "footer": {
+      "description": "Lunq offre un support intelligent et rapide pour que vous puissiez rester concentré sur votre travail—pendant que nous nous occupons du reste.",
+      "client": {
+        "title": "Pour les Clients",
+        "findFreelancers": "Trouver des Freelances",
+        "PostProject": "Publier un Projet",
+        "RefundPolicy": "Politique de Remboursement",
+        "Privacy Policy": "Politique de Confidentialité"
+      },
+      "freelancer": {
+        "title": "Pour les Freelances",
+        "findWork": "Trouver du Travail",
+        "createAccount": "Créer un Compte",
+        "Privacy Policy": "Politique de Confidentialité"
+      },
+      "Subscribe": "S'abonner",
+      "des": "Inscrivez-vous pour des offres exclusives, des nouveautés et plus encore."
+    }
+  },
+  "about": {
+    "section1": {
+      "title": "À propos de nous - Lunq",
+      "description": "Chez Lunq, nous connectons les entreprises avec les meilleurs talents freelances à travers diverses industries. Notre plateforme garantit une expérience fluide pour les clients et les freelances, répondant à leurs besoins spécifiques. Que vous soyez une startup ou une entreprise, Lunq vous aide à réussir avec des solutions de performance optimisées.",
+      "button": "Recruter des Freelances"
+    },
+    "sections2": {
+      "description1": "Chez Lunq, nous sommes passionnés par la connexion des entreprises avec les meilleurs freelances du monde entier. Notre plateforme rassemble des talents de premier ordre et des clients, garantissant que chaque projet répond aux normes les plus élevées. Nous prospérons grâce à la qualité, l'innovation et la collaboration. Lunq permet aux entreprises de trouver les freelances parfaits et les aide à atteindre leurs objectifs efficacement. Que vous recherchiez du développement web, du design, de la création de contenu ou tout autre service, nous assurons une expérience fluide du début à la fin. Notre mission est de créer des opportunités, de favoriser la créativité et de fournir des résultats exceptionnels qui aident les entreprises à croître et à réussir.",
+      "description2": "Nous croyons en la puissance de la connexion. Nous offrons aux entreprises un accès à un écosystème riche de talents dans toutes les catégories de services professionnels. Qu'elles soient petites ou grandes, notre plateforme et notre réseau vérifié offrent des opportunités et de l'excellence à toutes les échelles.",
+      "VerifiedClients": "Clients Vérifiés",
+      "verifiedCount": "4000+",
+      "VerifiedFreelancers": "Freelances Vérifiés",
+      "freelancerCount": "10 000+",
+      "OrdersCompleted": "Commandes Terminées",
+      "orderCount": "2000+",
+      "Reviews": "Avis",
+      "reviewCount": "500+"
+    },
+    "sections3": {
+      "title": "Notre Rêve",
+      "description": "Notre rêve est de construire un monde où les entreprises et les freelances collaborent de manière transparente pour créer des solutions innovantes. Nous envisageons une plateforme qui donne aux organisations accès aux meilleurs talents, tout en offrant aux freelances des opportunités de montrer leurs compétences et de grandir. En favorisant une communauté de créativité, d'expertise et de confiance, nous visons à révolutionner la façon dont le travail est effectué, rendant le succès des entreprises accessible à tous."
+    },
+    "section4": {
+      "title": "Notre Mission",
+      "description": "Notre mission est de combler le fossé entre les entreprises et les freelances qualifiés, en offrant un accès à des talents de premier ordre dans diverses industries. Nous nous engageons à fournir des services de haute qualité qui garantissent le succès et offrent des résultats exceptionnels. Notre plateforme est conçue pour être fluide et fiable, assurant une expérience sans heurts du début à la fin du projet. En connectant les entreprises avec des professionnels de haut niveau, nous permettons aux organisations d'atteindre leurs objectifs efficacement. En nous concentrant sur le talent, l'innovation et la satisfaction client, nous aspirons à être la plateforme de référence pour les entreprises recherchant des freelances compétents pour donner vie à leurs idées."
+    },
+    "section5": {
+      "title": "Notre Vision",
+      "description": "Notre vision est de devenir la plateforme leader qui connecte les entreprises avec des freelances exceptionnels, stimulant l'innovation et le succès à travers les industries. Nous visons à créer un monde où le talent et l'opportunité se rencontrent de manière transparente, permettant aux clients et aux freelances de s'épanouir. Grâce à notre engagement envers la qualité, la fiabilité et la collaboration, nous nous efforçons de façonner l'avenir du travail, permettant aux entreprises et aux freelances d'atteindre leur plein potentiel."
+    }
+  },
+  "contact": {
+    "hero_section": {
+      "title": "Contactez-nous",
+      "description": "Nous serions ravis d'avoir de vos nouvelles ! Que vous ayez des questions, ayez besoin d'assistance ou souhaitiez partager vos retours, notre équipe est là pour vous aider."
+    },
+    "section2": {
+      "title": "Entrons en contact",
+      "description": "De même, une variété d'activités enrichit la vie, alliant vigueur et équilibre. Le résultat est un mode de vie non seulement dynamique mais aussi profondément épanouissant.",
+      "form": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "email": "E-mail",
+        "phone": "Sujet",
+        "message": "Message",
+        "submit": "Envoyer le message"
+      }
+    },
+    "ContactDetails": {
+      "title": "Coordonnées",
+      "description": "De même, une variété d'activités enrichit la vie, alliant vigueur et équilibre. Le résultat est un mode de vie non seulement dynamique mais aussi profondément épanouissant.",
+      "address": "Adresse",
+      "location": "123 Queensberry Street, North Melbourne VIC3051, Australie.",
+      "email": "E-mail",
+      "emailAddress": "ali@boxcars.com",
+      "phone": "Téléphone"
+    }
+  },
+  "hire_top_talent": {
+    "title": "Trouvez les Meilleurs Talents",
+    "description": "Sélectionnez des talents de premier ordre qui correspondent aux objectifs et aux besoins de votre organisation. Notre plateforme vous connecte avec des professionnels qualifiés qui peuvent stimuler l'innovation, améliorer la productivité et assurer le succès de vos projets, en fournissant des résultats exceptionnels à chaque fois.",
+    "top_freelancers": "Meilleurs Freelances",
+    "des": "Trouvez des professionnels qualifiés prêts pour vos projets"
+  },
+  "services": {
+    "title": "Choisissez les meilleurs talents pour la réussite de votre organisation.",
+    "description": "Choisissez le freelance idéal pour élever votre organisation grâce à des compétences, une expérience et une expertise de premier ordre.",
+    "button": "Recruter des Freelances",
+    "top_backend_freelancers": "Meilleurs Freelances Backend",
+    "des": "Trouvez le talent backend parfait pour vos projets parmi notre liste sélectionnée de professionnels.",
+    "serviceTitle": "Nos services populaires",
+    "serviceButton": "Voir toutes les catégories",
+    "hireTopTalent": "Trouver les Meilleurs Talents",
+    "seeServices": "Voir les Services",
+    "findTopTalent": "Trouver les Meilleurs Talents",
+    "viewServices": "Voir les Services",
+    "viewProject": "Voir le Projet",
+    "experience": "Expérience",
+    "jobCompleted": "Jobs Completés",
+    "dailyRate": "Taux Journalier",
+    "hireFreelancer": "Recruter un Freelance",
+    "hiring": "Recrutement...",
+    "completed": "Terminé"
+  },
+  "job_board": {
+    "title": "Publiez des Offres et Trouvez des Talents",
+    "description": "Bienvenue sur notre Tableau d'Offres, où les entreprises peuvent publier des opportunités d'emploi et se connecter avec des candidats qualifiés. Que vous recrutiez pour un poste à temps plein ou que vous recherchiez des talents freelances, nous fournissons les outils et la plateforme pour rendre votre processus de recrutement efficace et réussi.",
+    "button": "Publier une Offre",
+    "viewJobs": {
+      "title": "Offres d'Emploi Disponibles",
+      "description": "Parcourez nos dernières offres d'emploi et trouvez votre prochaine opportunité de carrière.",
+      "search": "Rechercher un emploi",
+      "JobBoard": "Tableau d'Offres",
+      "description2": "Trouvez les opportunités parfaites qui correspondent à vos compétences",
+      "serviceType": "Type de Service",
+      "category": "Type de Catégorie"
+    },
+    "notFound": {
+      "title": "Aucune offre trouvée",
+      "description": "Essayez d'ajuster vos filtres ou revenez plus tard pour de nouvelles opportunités"
+    }
+  },
+  "FreelancherJobBoard": {
+    "title": "Trouvez votre prochaine opportunité !",
+    "description": "Découvrez des opportunités d'emploi passionnantes qui correspondent à vos compétences et objectifs de carrière. Notre plateforme connecte les professionnels talentueux avec des entreprises innovantes."
+  },
+  "tender": {
+    "title": "Parcourir et Soumettre des Appels d'Offres",
+    "description": "Bienvenue sur notre Portail d'Appels d'Offres, où les entreprises et les freelances peuvent trouver et soumettre des opportunités de projet. Que vous souhaitiez publier un projet ou soumissionner à un appel d'offres, nous garantissons un processus fluide pour vous connecter avec les professionnels et organisations adaptés.",
+    "button": "Publier Votre Appel d'Offres",
+    "viewJobs": {
+      "title": "Appels d'Offres en Cours",
+      "description": "Trouvez des opportunités de projet qui correspondent à votre expertise.",
+      "search": "Rechercher un emploi",
+      "JobBoard": "Appels d'Offres",
+      "Job": "Offres d'emploi",
+      "description2": "Explorez les appels d'offres disponibles et soumettez vos propositions",
+      "serviceType": "Type de Service",
+      "category": "Type de Catégorie",
+      "filter": {
+        "newestFirst": "Plus récent en premier",
+        "oldestFirst": "Plus ancien en premier"
+      }
+    },
+    "notFound": {
+      "title": "Aucun appel d'offres trouvé",
+      "description": "Essayez d'ajuster vos filtres ou consultez à nouveau plus tard pour de nouvelles opportunités"
+    }
+  },
+  "freelancherDashboard": {
+    "sidebar": {
+      "jobs": "Offres d'emploi",
+      "Tenders": "Appels d'offres",
+      "Follows": "Abonnements"
+    },
+    "jobs": {
+      "tabs": {
+        "AppliedJobs": "Candidatures envoyées",
+        "shortlisted": "Offres présélectionnées",
+        "CurrentJobs": "Emplois en cours"
+      },
+      "buttonOne": "Voir les détails",
+      "buttonTwo": "Message au client"
+    },
+    "Tenders": {
+      "tabs": {
+        "AppliedTenders": "Appels d'offres soumissionnés",
+        "shortlistedTenders": "Appels d'offres présélectionnés",
+        "CurrentTenders": "Appels d'offres en cours"
+      },
+      "buttonOne": "Voir les détails",
+      "buttonTwo": "Message au client"
+    },
+    "Follows": {
+      "tabs": {
+        "FollowRequests": "Demandes d'abonnement",
+        "Followers": "Abonnés"
+      },
+      "buttonOne": "Suivi"
+    }
+  },
+  "FreelancherTender": {
+    "title": "Commencez à explorer les appels d'offres dès aujourd'hui !",
+    "description": "Que vous soumettiez une proposition ou publiiez un projet, notre plateforme simplifie le processus pour les clients et les freelances, garantissant des résultats de qualité et des collaborations réussies."
+  },
+  "my_project": {
+    "title": "Projets en Cours",
+    "description": "Restez maître de votre travail et assurez une collaboration fluide jusqu'à l'achèvement du projet !",
+    "search": "Rechercher",
+    "Extend": "Prolonger la date de livraison",
+    "deliver": "Livrer maintenant",
+    "filter_status": {
+      "all_project": "Tous les Projets",
+      "inprocess": "En Cours",
+      "complete": "Terminé",
+      "pending": "En Attente",
+      "delivered": "Livré"
+    },
+    "project": {
+      "client": "Client",
+      "deadline": "Échéance",
+      "amount": "Montant",
+      "status": "Statut",
+      "view_details": "Voir les Détails"
+    },
+    "status": {
+      "inprogress": "En Cours",
+      "completed": "Terminé"
+    },
+    "project_details": {
+      "title": "Détails du Projet",
+      "description": "Informations complètes sur ce projet",
+      "information": "Informations de Base",
+      "client": "Client",
+      "deadline": "Échéance",
+      "amount": "Montant",
+      "status": "Statut",
+      "view_details": "Voir les Détails",
+      "AdditionalInformation": "Informations Supplémentaires",
+      "projectId": "ID du Projet",
+      "TenderID": "ID de l'Appel d'Offres"
+    }
+  },
+  "invoiceButton": {
+    "buttonOne": "Prolonger la date de livraison",
+    "buttonTwo": "Livrer maintenant",
+    "buttonOneModal": {
+      "title": "Sélectionner la date et ajouter une raison",
+      "inputOne": "Date",
+      "inputOnePlaceHolder": "Choisir une date",
+      "InputTwo": "Ajouter une raison",
+      "InputTwoPlaceHolder": "Entrer la raison",
+      "submit": "Soumettre"
+    },
+    "buttonTwoModal": {
+      "title": "Terminer le projet",
+      "lebel": "Fichier/Message",
+      "placeholder": "Écrire un message / Envoyer un message",
+      "cencel": "Annuler",
+      "MarkAsCompleted": "Marquer comme terminé"
+    }
+  },
+  "invoices": {
+    "title": "Factures",
+    "description": "Avec notre système de facturation simple, la gestion des paiements est rapide et facile pour les freelances et les clients. Ne manquez plus jamais un paiement ou un détail !",
+    "search": "Rechercher",
+    "filter_status": {
+      "all_project": "Toutes les Factures",
+      "paid": "Payée",
+      "pending": "En Attente",
+      "overdue": "En Retard"
+    },
+    "project": {
+      "client": "Client",
+      "amount": "Montant",
+      "service": "Service",
+      "status": "Statut",
+      "date": "Date",
+      "view_details": "Voir les Détails",
+      "paynow": "Payer Maintenant"
+    },
+    "status": {
+      "inprogress": "En Cours",
+      "completed": "Terminé"
+    },
+    "project_details": {
+      "title": "Détails de la Facture",
+      "client": "Nom du Client",
+      "service": "Type de Service",
+      "project": "Nom du Projet",
+      "working": "Jours de Travail",
+      "total": "Montant Total",
+      "status": "Statut"
+    }
+  },
+  "freelancher_profile": {
+    "edit_profile": "Modifier le Profil",
+    "available": "Disponible",
+    "verifiedFreelancer": "Freelancer Verifié",
+    "dayRate": "Taux journalier",
+    "skils": {
+      "educations": {
+        "title": "Éducation et Certifications",
+        "form": {
+          "title": "Ajouter Formation et certifications",
+          "degree": "Diplôme",
+          "degreePlaceholder": "Sélectionner un diplôme",
+          "school": "École/Université",
+          "institutionPlaceholder": "Sélectionner une école/université",
+          "startYear": "Sélectionner l'année de début",
+          "yearPlaceholder": "Année",
+          "endYear": "Sélectionner l'année de fin",
+          "cancel": "Annuler",
+          "saveChanges": "Sauvegarder"
+        }
+      },
+      "project": {
+        "title": "Projets",
+        "des": "Découvrez mes réalisations et études de cas détaillées.",
+        "button1": "Voir tous les projets",
+        "button2": "Ajouter un nouveau projet",
+        "addNewProjectModal": {
+          "title": "Ajouter un nouveau projet",
+          "name": "Nom",
+          "titleName": "Titre",
+          "completeDate": "Date d'achèvement",
+          "description": "Description",
+          "cancel": "Annuler",
+          "saveChanges": "Sauvegarder"
+        }
+      },
+      "contact": {
+        "title": "Contacts",
+        "button1": "Abonnés",
+        "schedulemetting": "Planifier une réunion",
+        "message": "Message"
+      },
+      "skils": {
+        "title": "Compétences",
+        "title1": "Compétences générales",
+        "title2": "Compétences techniques",
+        "title3": "Compétences fonctionnelles",
+        "skilsmodal": {
+          "addskil": "Ajouter une compétence",
+          "category": "Catégorie",
+          "categoryType": {
+            "softSkills": "Compétences générales",
+            "technicalSkills": "Compétences techniques",
+            "functionalSkills": "Compétences fonctionnelles"
+          },
+          "skillName": "Nom de la compétence",
+          "skillNamePlaceholder": "Entrez le nom de la compétence",
+          "cancel": "Annuler",
+          "saveChanges": "Sauvegarder"
+        }
+      },
+      "CommentSection": "Section des commentaires",
+      "experience": {
+        "title": "Expérience",
+        "form": {
+          "title": "Ajouter une expérience",
+          "companyName": "Nom de l'entreprise",
+          "companyPlaceholder": "Entrez le nom de l'entreprise",
+          "project": "Projet",
+          "projectPlacholder": "Entrez le nom du projet",
+          "description": "Description",
+          "descriptionPlaceholder": "Entrez la description de l'expérience",
+          "startDate": "Date de début",
+          "startDatePlaceholder": "Sélectionnez une date de début",
+          "endDate": "Date de fin",
+          "endDatePlaceholder": "Sélectionnez une date de fin",
+          "cancel": "Annuler",
+          "saveChanges": "Sauvegarder"
+        }
+      }
+    }
+  },
+  "client_profile": {
+    "button": {
+      "Followers": "Abonnés",
+      "edit_profile": "Modifier le profil",
+      "viewTender": "Voir les appels d'offres"
+    },
+    "ClientProfile": {
+      "company_name": "Nom de l'entreprise",
+      "location": "Localisation",
+      "email": "E-mail",
+      "about": "À propos de l'entreprise",
+      "aboutDescription": "Nous sommes une agence digitale créative spécialisée dans le développement d'applications mobiles et la conception graphique. Notre équipe allie innovation, technologie et design pour créer des expériences mobiles fluides et des visuels percutants qui permettent aux marques de se démarquer. De la conception au lancement, nous développons des applications centrées sur l'utilisateur et des visuels captivants qui stimulent l'engagement et la croissance."
+    },
+    "tender": {
+      "title": "Appels d'offres en cours",
+      "description": "Recherche rédacteur de contenu SEO",
+      "text1": "Catégorie",
+      "text2": "Type de service"
+    },
+    "post": {
+      "title": "Vie de l'entreprise",
+      "button": "Ajouter une nouvelle publication",
+      "addTitle": "Ajouter une publication Vie de l'entreprise",
+      "editTitle": "Modifier la publication Vie de l'entreprise",
+      "postImage": "Image de la publication",
+      "addImage": "Ajouter une image",
+      "editImage": "Modifier l'image",
+      "ChangeImageButton": "Changer l'image",
+      "postDescription": "Description de la publication",
+      "postDescriptionPlaceholder": "Entrez la description de la publication",
+      "cancel": "Annuler",
+      "saveChanges": "Sauvegarder"
+    },
+    "editProfile": {
+      "title": "Modifier le profil",
+      "editButton": "Modifier l'image",
+      "Cancel": "Annuler",
+      "SaveChanges": "Sauvegarder",
+      "fullName": "Nom complet",
+      "companyName": "Nom de l'entreprise",
+      "aboutCompany": "À propos de votre entreprise",
+      "location": "Localisation"
+    }
+  },
+  "allFreelancers": {
+    "title": "Tous les Freelances",
+    "description": "Découvrez les professionnels talentueux prêts à apporter votre projet à la réalité",
+    "search": "Rechercher des freelances par nom",
+    "loadingText": "Chargement des freelances...",
+    "errorText": "Erreur lors du chargement des freelances. Veuillez réessayer.",
+    "noFreelancersFound": "Aucun freelance trouvé.",
+    "follow": "Suivre",
+    "completedJobs": "Jobs Completés",
+    "dailyRate": "Taux Journalier",
+    "experience": "Expérience",
+    "verified": "Vérifié ",
+    "viewProfile": "Voir le Profil"
+  },
+  "subscription": {
+    "pricingPlan": "Plan Tarifaire",
+    "title": "Vos Abonnements",
+    "description": "Gérez vos abonnements actuels et leurs fonctionnalités."
+  },
+  "package": {
+    "pricingPlan": "Plan Tarifaire",
+    "title": "Des formules pour toutes les tailles",
+    "description": "Des tarifs simples et transparents qui évoluent avec vous. Essayez gratuitement n'importe quelle formule pendant 30 jours."
+  },
+  "footer": {
+    "description": "Lunq offre un support intelligent et rapide pour que vous puissiez rester concentré sur votre travail—pendant que nous gérons le reste.",
+    "client": {
+      "title": "Pour les Clients",
+      "findFreelancers": "Trouver des Freelances",
+      "PostProject": "Publier un Projet",
+      "RefundPolicy": "Politique de Remboursement",
+      "Privacy Policy": "Politique de Confidentialité"
+    },
+    "freelancer": {
+      "title": "Pour les Freelances",
+      "findWork": "Trouver du Travail",
+      "createAccount": "Créer un Compte",
+      "Privacy Policy": "Politique de Confidentialité"
+    },
+    "Subscribe": "S'abonner",
+    "des": "Inscrivez-vous pour des offres exclusives, des nouveautés et plus encore.",
+    "copyright": "Copyright",
+    "allRightsReserved": "Lunq. Tous droits réservés."
+  },
+  "messageClient": {
+    "reportButton": "Signaler",
+    "viewFreelancerProfile": "Voir le Profil du Freelance",
+    "online": "En ligne",
+    "noMessage": "Aucun message pour le moment. Commencez la conversation !",
+    "layout": "Poursuivez vos conversations",
+    "typeMessage": "Tapez votre message...",
+    "reportModal": {
+      "title": "Signaler le Client",
+      "reason": "Raison du Signalement",
+      "reasonPlaceholder": "Écrire la Raison",
+      "description": "Vérifier le Message",
+      "descriptionPlaceholder": "Écrire le Message / Envoyer le Message",
+      "cancel": "Annuler",
+      "submit": "Signaler le Freelance"
+    }
+  },
+  "freeLancherPublicProfile": {
+    "Followers": "Abonnés",
+    "available": "Disponible",
+    "dayRate": "Taux Journalier",
+    "languages": "Langues",
+    "educations": "Formation",
+    "projects": "Projets",
+    "contact": "Contact",
+    "skills": "Compétences",
+    "certifications": "Certifications",
+    "CommentSection": "Section Commentaires",
+    "experience": "Expérience",
+    "notfound": "Aucun parcours éducatif trouvé.",
+    "project": {
+      "des": "Découvrez mes réalisations et études de cas détaillées.",
+      "viewAllProject": "Voir Tous les Projets"
+    },
+    "contant": {
+      "follow": "Suivre",
+      "unfollow": "Ne plus suivre",
+      "schedulemetting": "Planifier une Réunion",
+      "message": "Message"
+    },
+    "skilsType": {
+      "softSkills": "Compétences Générales",
+      "technicalSkills": "Compétences Techniques",
+      "functionalSkills": "Compétences Fonctionnelles"
+    },
+    "certificationsmodal": {
+      "institution": "Institution",
+      "obtained": "obtenu"
+    }
+  },
+  "clientProfile": {
+    "follow": "Suivre",
+    "unfollow": "Ne plus suivre",
+    "share": "Partager",
+    "consultWebsite": "Consulter le site",
+    "companyName": "Nom de l'entreprise",
+    "location": "Localisation",
+    "aboutCompany": "À propos de l'entreprise",
+    "ongoingTenders": "Appels d'offres en cours",
+    "viewTender": "Voir l'appel d'offres",
+    "des": "Rédacteur SEO recherché",
+    "category": "Catégorie",
+    "serviceType": "Type de service",
+    "companytype": "Cycle de vie de l'entreprise"
+  },
+  "companyProfile": {
+    "edit": {
+      "button": "Modifier",
+      "title": "Modifier le profil de l'entreprise",
+      "photos": "Photos",
+      "upload": "Télécharger l'image de profil",
+      "coverPhoto": "Photo de couverture",
+      "changeCover": "Changer la photo de couverture",
+      "companyInformation": "Informations de l'entreprise",
+      "input": {
+        "companyName": "Nom de l'entreprise",
+        "location": "Localisation",
+        "aboutCompany": "À propos de votre entreprise"
+      },
+      "cencel": "Annuler",
+      "saveChanges": "Enregistrer les modifications"
+    },
+    "aboutCompany": "À propos de l'entreprise",
+    "jobs": "Emplois",
+    "followers": "Abonnés",
+    "Links": {
+      "title": "Liens",
+      "website": "Site web",
+      "facebook": "Facebook",
+      "instagram": "Instagram"
+    },
+    "CompanyInformation": {
+      "title": "Informations de l'entreprise",
+      "nameOne": "SIREN de l'entreprise (Numéro d'enregistrement)",
+      "nameTwo": "SIRET de l'entreprise (Numéro d'établissement)",
+      "nameThree": "Numéro de TVA de l'entreprise (ID TVA)"
+    },
+    "editInformations": {
+      "title": "Modifier les informations de l'entreprise",
+      "input": {
+        "companyName": "Nom de l'entreprise",
+        "companyPlaceholder": "Nom de l'entreprise",
+        "companySIREN": "SIREN de l'entreprise (Numéro d'enregistrement)",
+        "companySIRENPlaceholder": "SIREN de l'entreprise (Numéro d'enregistrement)",
+        "companySIRET": "SIRET de l'entreprise (Numéro d'établissement)",
+        "companySIRETPlaceholder": "SIRET de l'entreprise (Numéro d'établissement)",
+        "companyVatid": "Numéro de TVA de l'entreprise",
+        "companyVatidPlaceholder": "Numéro de TVA de l'entreprise",
+        "CompanySize": "Taille de l'entreprise",
+        "companySizePlaceholder": "Sélectionner la taille de l'entreprise",
+        "companyEmail": "Email de l'entreprise",
+        "companyEmailPlaceholder": "Email de l'entreprise"
+      },
+      "document": {
+        "title": "Documents",
+        "documentOne": "Kbis ou Statuts de l'entreprise (EI) (Enregistrement de l'entreprise ou Statuts)",
+        "documentTwo": "RC Pro de l'entreprise (Assurance responsabilité civile professionnelle)",
+        "documentThree": "Certificat de TVA de l'entreprise (Certificat de TVA)"
+      }
+    }
+  }
+}
